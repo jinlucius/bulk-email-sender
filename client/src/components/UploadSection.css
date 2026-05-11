@@ -1,0 +1,279 @@
+.uploadSection{
+
+  width:100%;
+
+  min-height:100vh;
+
+  padding:120px 8%;
+
+  background:#070816;
+
+  color:white;
+}
+
+/* TOP */
+
+.uploadTop{
+
+  text-align:center;
+
+  margin-bottom:70px;
+}
+
+.uploadTop p{
+
+  color:#8b5cf6;
+
+  letter-spacing:4px;
+
+  font-size:14px;
+
+  font-weight:700;
+
+  margin-bottom:20px;
+}
+
+.uploadTop h2{
+
+  font-size:4rem;
+
+  line-height:1.2;
+
+  font-weight:800;
+
+  letter-spacing:-2px;
+}
+
+/* CARD */
+
+.uploadCard{
+
+  width:100%;
+
+  max-width:900px;
+
+  margin:auto;
+
+  padding:50px;
+
+  border-radius:32px;
+
+  background:
+  rgba(255,255,255,0.05);
+
+  backdrop-filter:blur(20px);
+
+  border:
+  1px solid rgba(255,255,255,0.08);
+
+  box-shadow:
+  0 20px 60px
+  rgba(0,0,0,0.4);
+}
+
+/* INPUT */
+
+.inputBox{
+
+  margin-bottom:35px;
+}
+
+.inputBox label{
+
+  display:block;
+
+  margin-bottom:15px;
+
+  font-size:1rem;
+
+  font-weight:600;
+
+  color:#fff;
+}
+
+.inputBox input{
+
+  width:100%;
+
+  padding:18px;
+
+  border-radius:16px;
+
+  border:
+  1px solid rgba(255,255,255,0.08);
+
+  background:
+  rgba(255,255,255,0.04);
+
+  color:white;
+
+  outline:none;
+
+  font-size:1rem;
+}
+
+/* TEXTAREA */
+
+.inputBox textarea{
+
+  width:100%;
+
+  height:220px;
+
+  resize:none;
+
+  padding:22px;
+
+  border-radius:20px;
+
+  border:
+  1px solid rgba(255,255,255,0.08);
+
+  background:
+  rgba(255,255,255,0.04);
+
+  color:white;
+
+  outline:none;
+
+  font-size:1rem;
+
+  line-height:1.8rem;
+}
+
+/* BUTTON */
+
+.sendBtn{
+
+  width:100%;
+
+  padding:20px;
+
+  border:none;
+
+  border-radius:18px;
+
+  background:
+  linear-gradient(
+    to right,
+    #8b5cf6,
+    #06b6d4
+  );
+
+  color:white;
+
+  font-size:1.1rem;
+
+  font-weight:700;
+
+  cursor:pointer;
+
+  transition:0.3s;
+}
+
+.sendBtn:hover{
+
+  transform:
+  translateY(-4px);
+
+  box-shadow:
+  0 15px 35px
+  rgba(139,92,246,0.35);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+  .uploadTop h2{
+
+    font-size:2.8rem;
+  }
+
+  .uploadCard{
+
+    padding:30px;
+  }
+}
+
+@media(max-width:480px){
+
+  .uploadSection{
+
+    padding:100px 6%;
+  }
+
+  .uploadTop h2{
+
+    font-size:2.2rem;
+  }
+
+  .uploadCard{
+
+    padding:22px;
+  }
+}
+/* RESULT BOX */
+
+.resultBox{
+
+  margin-top:40px;
+
+  display:grid;
+
+  grid-template-columns:
+  repeat(auto-fit,minmax(200px,1fr));
+
+  gap:20px;
+}
+
+/* CARD */
+
+.resultCard{
+
+  padding:35px;
+
+  border-radius:24px;
+
+  background:
+  rgba(255,255,255,0.05);
+
+  border:
+  1px solid rgba(255,255,255,0.08);
+
+  text-align:center;
+
+  backdrop-filter:blur(20px);
+}
+
+.resultCard h2{
+
+  font-size:3rem;
+
+  color:white;
+
+  margin-bottom:12px;
+}
+
+.resultCard p{
+
+  color:#b0b0b0;
+
+  font-size:1rem;
+}
+
+/* SUCCESS */
+
+.success{
+
+  border:
+  1px solid rgba(0,255,140,0.35);
+}
+
+/* FAILED */
+
+.failed{
+
+  border:
+  1px solid rgba(255,70,70,0.35);
+}
